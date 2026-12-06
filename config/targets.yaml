@@ -111,6 +111,8 @@ companies:
   name: Aravolta
 - domain: gosats.io
   name: GoSats
+- domain: ramain.ai
+  name: RamAIn
 ats:
 - board: ashby
   slug: craze
