@@ -113,6 +113,8 @@ companies:
   name: GoSats
 - domain: ramain.ai
   name: RamAIn
+- domain: retape.ai
+  name: Retape
 ats:
 - board: ashby
   slug: craze
