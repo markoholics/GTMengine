@@ -115,6 +115,8 @@ companies:
   name: RamAIn
 - domain: retape.ai
   name: Retape
+- domain: getlexi.io
+  name: Lexi
 ats:
 - board: ashby
   slug: craze
